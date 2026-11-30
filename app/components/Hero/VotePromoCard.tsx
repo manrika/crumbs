@@ -27,7 +27,6 @@ const VotePromoCard: React.FC = () => {
         scrollSnapAlign: "start",
         display: "flex",
         flexDirection: "column",
-        justifyContent: "flex-end",
       }}
     >
       {/* Background image */}
@@ -57,35 +56,43 @@ const VotePromoCard: React.FC = () => {
         sx={{
           position: "relative",
           zIndex: 2,
+          mt: "24px",
           p: "16px",
           display: "flex",
           flexDirection: "column",
-          gap: 3,
+          justifyContent: "space-between",
+          height: "100%",
         }}
       >
-        <Typography
-          sx={{
-            fontFamily: "'Poppins', sans-serif",
-            fontWeight: 600,
-            fontSize: 12,
-            color: "#fff",
-            letterSpacing: "8%",
-            textTransform: "uppercase",
-            textAlign: "center",
-          }}
-        >
-          Vote for your favourite for a chance to{" "}
-          <Box
-            component="span"
+        <Box sx={{ display: "flex", flexDirection: "column", gap: 1 }}>
+          <Typography
             sx={{
-              textDecoration: "underline",
-              textUnderlineOffset: "3px",
+              fontFamily: "'Poppins', sans-serif",
+              fontWeight: 900,
+              fontSize: 38,
+              color: "#361D00",
+              letterSpacing: "8%",
+              textTransform: "uppercase",
+              lineHeight: 1.2,
+              textAlign: "center",
             }}
           >
-            win
-          </Box>{" "}
-          a box of cookies!
-        </Typography>
+            Win a box of cookies
+          </Typography>
+          <Typography
+            sx={{
+              fontFamily: "'Poppins', sans-serif",
+              fontWeight: 700,
+              fontSize: 12,
+              color: "#fff",
+              letterSpacing: "8%",
+              textTransform: "uppercase",
+              textAlign: "center",
+            }}
+          >
+            Cast your vote in the Crumbies Awards 2026 for a chance to win.
+          </Typography>
+        </Box>
         <Button variant="outlined" label="Vote now" onPress={onPress} />
       </Box>
     </Box>
