@@ -45,7 +45,7 @@ const Button: React.FC<Props> = ({
         },
 
         "&.Mui-disabled": {
-          backgroundColor: "rgba(216, 208, 199, 0.25)",
+          backgroundColor: "#361d0051",
           borderColor: "rgba(255, 255, 255, 0.3)",
           color: "rgba(255, 255, 255, 0.5)",
           cursor: "not-allowed",
