@@ -104,7 +104,7 @@ const VotingForm: React.FC<Props> = ({ nominees }) => {
           sx={{
             color: "#3D2008",
             fontFamily: "'Poppins', sans-serif",
-            fontWeight: 600,
+            fontWeight: 800,
             fontSize: 12,
             textTransform: "uppercase",
             letterSpacing: "0.5px",
