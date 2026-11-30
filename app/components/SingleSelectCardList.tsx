@@ -45,7 +45,8 @@ const SingleSelectCardList: React.FC<SingleSelectCardListProps> = ({
               textAlign: "left",
               font: "inherit",
               cursor: "pointer",
-              border: selected ? "2px solid #BCB4DD" : "1px solid #F5EAE1",
+              border: selected ? "2px solid #361D00" : "1px solid #361d0092",
+              backgroundColor: selected ? "#f8f5f0" : "#efe2ce",
               borderRadius: "16px",
               boxSizing: "border-box",
               transition: "border-color 150ms ease",
@@ -53,7 +54,7 @@ const SingleSelectCardList: React.FC<SingleSelectCardListProps> = ({
 
               "@media (hover: hover) and (pointer: fine)": {
                 "&:hover": {
-                  borderColor: "#BCB4DD",
+                  border: "2px solid #361D00",
                 },
               },
 

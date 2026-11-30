@@ -52,7 +52,7 @@ const Input: React.FC<InputProps> = ({
         sx={{
           color: "#3D2008",
           fontFamily: "'Poppins', sans-serif",
-          fontWeight: 600,
+          fontWeight: 800,
           fontSize: 12,
           textTransform: "uppercase",
           letterSpacing: "0.5px",
@@ -88,15 +88,15 @@ const Input: React.FC<InputProps> = ({
             letterSpacing: "0.5px",
 
             "& fieldset": {
-              border: "1px solid #F4E9E0",
+              border: "1px solid #361d0092",
             },
 
             "&:hover fieldset": {
-              borderColor: "#E8D5C6",
+              borderColor: "#361D00",
             },
 
             "&.Mui-focused fieldset": {
-              borderColor: "#3D2008",
+              borderColor: "#361D00",
               borderWidth: "1px",
             },
 
@@ -111,7 +111,7 @@ const Input: React.FC<InputProps> = ({
 
           "& .MuiOutlinedInput-input": {
             "&::placeholder": {
-              color: "#C9AD92",
+              color: "#361d0092",
               opacity: 1,
             },
           },
