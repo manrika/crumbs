@@ -90,7 +90,7 @@ const VotePromoCard: React.FC = () => {
               textAlign: "center",
             }}
           >
-            Cast your vote in the Crumbies Awards 2026 for a chance to win.
+            Cast your vote in the Crumbies Awards 2026 for a chance to win
           </Typography>
         </Box>
         <Button variant="outlined" label="Vote now" onPress={onPress} />
