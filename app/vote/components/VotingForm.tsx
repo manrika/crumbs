@@ -159,7 +159,7 @@ const VotingForm: React.FC<Props> = ({ nominees }) => {
               fontFamily: "'Poppins', sans-serif",
               fontWeight: 500,
               fontSize: 12,
-              color: "rgba(54, 29, 0, 0.7)",
+              color: "rgb(54, 29, 0)",
               letterSpacing: "0.5px",
               textAlign: "center",
             }}
