@@ -28,6 +28,7 @@ const PageContainer: React.FC<Props> = ({
 }) => {
   return (
     <Box
+      className={noMargin ? undefined : "safe-area-top"}
       sx={{
         backgroundColor: "#F1E6D8",
         px: noMargin ? 0 : PAGE_RESPONSIVE_MARGIN,
