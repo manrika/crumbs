@@ -3,7 +3,11 @@
 import Link from "next/link";
 import { Typography } from "@mui/material";
 
-const CrumbsLogo = () => {
+type Props = {
+  inverseColour?: boolean;
+};
+
+const CrumbsLogo: React.FC<Props> = ({ inverseColour }) => {
   return (
     <Typography
       component={Link}
@@ -11,7 +15,7 @@ const CrumbsLogo = () => {
       sx={{
         fontFamily: "'Truculenta'",
         fontSize: 26,
-        color: "#BCB4DD",
+        color: inverseColour ? "#fff" : "#BCB4DD",
         letterSpacing: "5%",
         textTransform: "uppercase",
         textDecoration: "none",
