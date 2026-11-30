@@ -12,21 +12,25 @@ export const PAGE_RESPONSIVE_MARGIN = {
 };
 
 type Props = {
+  showLogo?: boolean;
   showNavBar?: boolean;
   showBreadCrumbs?: boolean;
   children: React.ReactNode;
+  noMargin?: boolean;
 };
 
 const PageContainer: React.FC<Props> = ({
+  showLogo = true,
   showNavBar,
   showBreadCrumbs,
   children,
+  noMargin,
 }) => {
   return (
     <Box
       sx={{
         backgroundColor: "#F1E6D8",
-        px: PAGE_RESPONSIVE_MARGIN,
+        px: noMargin ? 0 : PAGE_RESPONSIVE_MARGIN,
         mb: "24px",
         width: "100%",
         overflowX: "clip",
@@ -39,11 +43,12 @@ const PageContainer: React.FC<Props> = ({
           flexDirection: "column",
           gap: 2,
           justifyContent: "center",
-          py: "24px",
+          pt: noMargin ? 0 : "24px",
+          pb: "24px",
           alignItems: "center",
         }}
       >
-        <CrumbsLogo />
+        {showLogo && <CrumbsLogo />}
         {showNavBar && <NavBar />}
         <Box sx={{ width: "100%" }}>{showBreadCrumbs && <BreadCrumbs />}</Box>
       </Box>
